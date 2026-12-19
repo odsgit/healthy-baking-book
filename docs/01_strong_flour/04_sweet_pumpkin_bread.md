@@ -2,7 +2,7 @@
 
 > 설탕을 대폭 줄이고 찐 단호박의 자연스러운 단맛과 노란 빛깔을 담은 부드러운 식빵입니다.
 
-![단호박 퓨레 식빵](https://raw.githubusercontent.com/odsgit/healthy-baking-book/main/assets/images/04_sweet_pumpkin_bread.webp)
+![단호박 퓨레 식빵](https://raw.githubusercontent.com/odsgit/healthy-baking-book/main/assets/images/04_sweet_pumpkin_bread.jpg)
 <!-- Image Prompt: Soft golden sweet pumpkin loaf bread sliced on a wooden board, steamed pumpkin pieces nearby, warm natural light, food photography, realistic -->
 
 * **분량:** 식빵틀 1개 (20×10cm 기준)

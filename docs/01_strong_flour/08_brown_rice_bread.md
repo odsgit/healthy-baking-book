@@ -2,7 +2,7 @@
 
 > 쫀득한 현미 찹쌀가루를 블렌딩해 밀가루 사용량을 줄이고 구수한 곡물 향을 극대화한 식빵입니다.
 
-![현미 찹쌀 식빵](https://raw.githubusercontent.com/odsgit/healthy-baking-book/main/assets/images/08_brown_rice_bread.webp)
+![현미 찹쌀 식빵](https://raw.githubusercontent.com/odsgit/healthy-baking-book/main/assets/images/08_brown_rice_bread.jpg)
 <!-- Image Prompt: Chewy brown rice blended loaf bread sliced on a ceramic plate, rustic grains, warm morning light, photorealistic food photography -->
 
 * **분량:** 식빵틀 1개

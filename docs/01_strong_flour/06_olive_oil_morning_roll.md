@@ -2,7 +2,7 @@
 
 > 버터와 달걀 없이 엑스트라버진 올리브오일로 만들어 담백하고 깔끔하게 떨어지는 데일리 모닝빵입니다.
 
-![올리브오일 모닝빵](https://raw.githubusercontent.com/odsgit/healthy-baking-book/main/assets/images/06_olive_oil_morning_roll.webp)
+![올리브오일 모닝빵](https://raw.githubusercontent.com/odsgit/healthy-baking-book/main/assets/images/06_olive_oil_morning_roll.jpg)
 <!-- Image Prompt: Soft golden olive oil dinner rolls arranged in a wicker basket, small bowl of olive oil with rosemary, bright morning sunlight, food photography -->
 
 * **분량:** 12개분 (사각 오븐팬 1판)

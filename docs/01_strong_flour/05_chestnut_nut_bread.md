@@ -2,7 +2,7 @@
 
 > 고소한 밤과 호두·아몬드를 듬뿍 넣어 씹는 즐거움과 포만감을 살린 영양 식사빵입니다.
 
-![밤·견과류 통밀 식빵](https://raw.githubusercontent.com/odsgit/healthy-baking-book/main/assets/images/05_chestnut_nut_bread.webp)
+![밤·견과류 통밀 식빵](https://raw.githubusercontent.com/odsgit/healthy-baking-book/main/assets/images/05_chestnut_nut_bread.jpg)
 <!-- Image Prompt: Sliced whole wheat loaf bread studded with chestnuts and walnuts, wooden cutting board, rustic linen napkin, natural daylight, photorealistic -->
 
 * **분량:** 식빵틀 1개

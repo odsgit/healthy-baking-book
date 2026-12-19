@@ -2,7 +2,7 @@
 
 > 소금과 버터 양을 기존 레시피보다 30% 줄이면서도, 올챙이 성형 특유의 폭신한 결을 그대로 살린 버터롤입니다.
 
-![저염 버터롤](https://raw.githubusercontent.com/odsgit/healthy-baking-book/main/assets/images/07_low_salt_butter_roll.webp)
+![저염 버터롤](https://raw.githubusercontent.com/odsgit/healthy-baking-book/main/assets/images/07_low_salt_butter_roll.jpg)
 <!-- Image Prompt: Crescent shaped golden butter rolls on parchment paper, light flaky interior, soft natural lighting, minimalist kitchen aesthetic -->
 
 * **분량:** 8개분

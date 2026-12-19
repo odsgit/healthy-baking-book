@@ -2,7 +2,7 @@
 
 > 시금치를 갈아 넣어 인공 색소 없이 산뜻한 초록빛을 내고, 우유 대신 무가당 두유를 사용한 영양 롤빵입니다.
 
-![시금치·두유 롤빵](https://raw.githubusercontent.com/odsgit/healthy-baking-book/main/assets/images/09_spinach_soymilk_roll.webp)
+![시금치·두유 롤빵](https://raw.githubusercontent.com/odsgit/healthy-baking-book/main/assets/images/09_spinach_soymilk_roll.jpg)
 <!-- Image Prompt: Vibrant natural green spinach and soymilk soft bread rolls on a white plate, fresh spinach leaves nearby, soft daylight, clean food photography -->
 
 * **분량:** 9개분

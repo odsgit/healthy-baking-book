@@ -2,7 +2,7 @@
 
 > 시판 땅콩버터와 마가린 대신 쑥가루와 흑임자 페이스트, 올리브오일로 고소하고 담백하게 구운 한국형 건강 소보로빵입니다.
 
-![쑥·흑임자 소보로빵](https://raw.githubusercontent.com/odsgit/healthy-baking-book/main/assets/images/10_mugwort_black_sesame_soboro.webp)
+![쑥·흑임자 소보로빵](https://raw.githubusercontent.com/odsgit/healthy-baking-book/main/assets/images/10_mugwort_black_sesame_soboro.jpg)
 <!-- Image Prompt: Korean mugwort and black sesame soboro buns with textured crumbly topping, dark ceramic plate, warm rustic daylight, photorealistic -->
 
 * **분량:** 6개분
