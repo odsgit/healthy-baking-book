@@ -10,6 +10,8 @@
   - [[상식] 가정용 전기오븐 예열·온도·스팀 완벽 가이드](docs/00_intro/tip_06_oven_and_baking.md)
   - [[상식] 달걀·우유·밀가루 알레르기 건강 대체재 공식](docs/00_intro/tip_07_allergen_substitutes.md)
   - [[상식] 무첨가 빵의 노화를 막는 보관·냉동·데우기 기술](docs/00_intro/tip_08_storage_and_reheating.md)
+  - [[상식] 실패를 줄이는 정밀 계량과 필수 홈베이킹 도구](docs/00_intro/tip_09_scaling_and_tools.md)
+  - [[상식] 홈베이킹 자주 겪는 실패 원인과 해결법 Q&A](docs/00_intro/tip_10_troubleshooting.md)
 - [제1부. 강력분 — 속 편한 발효와 담백한 식사빵](docs/01_strong_flour/README.md)
   - [저당 우유 식빵](docs/01_strong_flour/01_low_sugar_milk_bread.md)
   - [탕종 무설탕 식빵](docs/01_strong_flour/02_tangzhong_sugar_free_bread.md)
