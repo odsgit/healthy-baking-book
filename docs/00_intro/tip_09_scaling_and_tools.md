@@ -1,6 +1,9 @@
-# [상식] 실패를 줄이는 정확한 계량(g)과 필수 도구 가이드
+# 실패를 줄이는 정밀 계량과 필수 홈베이킹 도구
 
 > 요리에서 계량스푼과 컵은 편하지만, 베이킹에서는 **1g 단위의 전자저울**이 성공과 실패를 가릅니다.
+
+![실패를 줄이는 정밀 계량과 필수 홈베이킹 도구](https://raw.githubusercontent.com/odsgit/healthy-baking-book/main/assets/images/tip_09_scaling_and_tools.jpg)
+<!-- Image Prompt: Minimalist home baking toolkit featuring a digital kitchen scale, stainless steel mixing bowl, silicone spatula, whisk, parchment paper roll, and cooling rack on a wooden table, bright natural light, photorealistic -->
 
 ## 1. 왜 부피(컵) 대신 무게(g)로 계량할까요?
 * 밀가루는 체에 쳤는지, 통에서 꾹 눌러 담았는지에 따라 같은 1컵이라도 무게가 **20~30g 이상** 차이 날 수 있습니다.

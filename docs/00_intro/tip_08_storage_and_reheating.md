@@ -1,6 +1,9 @@
-# [상식] 무방부제 홈베이킹 보관법과 갓 구운 듯 데우기
+# 무첨가 빵의 노화를 막는 보관·냉동·데우기
 
 > 방부제와 유화제를 넣지 않은 건강 빵은 **냉장 보관을 피하고, 냉동 보관**해야 촉촉함이 가장 오래 유지됩니다.
+
+![무첨가 빵의 노화를 막는 보관·냉동·데우기](https://raw.githubusercontent.com/odsgit/healthy-baking-book/main/assets/images/tip_08_storage_and_reheating.jpg)
+<!-- Image Prompt: Freshly baked sliced whole wheat bread neatly wrapped in parchment paper and reusable freezer bags alongside a wooden bread box, clean bright kitchen counter, photorealistic -->
 
 ## 1. 절대 냉장고에 넣지 마세요
 * 전분이 가장 빠르게 딱딱해지는(노화) 온도 구간이 **0~4°C(냉장실)**입니다.

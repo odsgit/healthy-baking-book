@@ -1,6 +1,9 @@
-# [상식] 달걀·우유·버터 알레르기 대체 가이드
+# 달걀·우유·밀가루 알레르기 건강 대체재
 
 > 가족 중 특정 식재료에 민감한 사람이 있어도, **물성(수분·결합력·지방)**만 맞추면 대체 재료로도 충분히 완성할 수 있습니다.
+
+![달걀·우유·밀가루 알레르기 건강 대체재](https://raw.githubusercontent.com/odsgit/healthy-baking-book/main/assets/images/tip_07_allergen_substitutes.jpg)
+<!-- Image Prompt: Healthy allergy-friendly baking substitutes on a wooden board including ripe bananas, oat milk pitcher, silken tofu bowl, ground flaxseed with spoon, and olive oil bottle, bright daylight, photorealistic -->
 
 ## 1. 달걀 1개 (약 50~55g) 대체법
 * **바나나 퓨레 (약 50g):** 머핀·파운드·팬케이크에 적합하며 자연스러운 단맛을 더합니다.

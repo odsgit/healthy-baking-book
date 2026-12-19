@@ -1,6 +1,9 @@
-# [상식] 소금·이스트·베이킹파우더의 정확한 역할
+# 소금과 이스트의 과학 — 저염 베이킹과 팽창제
 
 > 건강을 생각해 소금을 아예 빼거나 팽창제를 무턱대고 늘리면 빵과 과자의 구조가 무너집니다.
+
+![소금과 이스트의 과학 — 저염 베이킹과 팽창제](https://raw.githubusercontent.com/odsgit/healthy-baking-book/main/assets/images/tip_05_salt_and_yeast.jpg)
+<!-- Image Prompt: Small ceramic dishes of sea salt, instant dry yeast granules, and aluminum-free baking powder with wooden measuring spoons on a clean marble surface, soft natural daylight, photorealistic -->
 
 ## 1. 소금: 간을 넘어 반죽을 단단하게 묶는 역할
 * **글루텐 강화:** 소금이 없으면 반죽이 흐물거리고 발효 가스를 가두지 못해 푹 주저앉습니다.

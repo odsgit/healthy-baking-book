@@ -1,6 +1,9 @@
-# [제빵 상식 003] 설탕과 버터를 줄이는 천연 대체당·건강 유지 가이드
+# 설탕과 버터를 줄이는 천연 대체당·건강 유지 가이드
 
 > 무작정 설탕과 기름을 0g으로 만들면 빵이 뻣뻣해지고 발효가 느려집니다. **역할을 이해하고 현명하게 대체**하는 것이 건강 홈베이킹의 핵심입니다.
+
+![설탕과 버터를 줄이는 천연 대체당·건강 유지 가이드](https://raw.githubusercontent.com/odsgit/healthy-baking-book/main/assets/images/tip_03_sweeteners_and_fats.jpg)
+<!-- Image Prompt: Flat lay of natural baking ingredients including raw cane sugar, small glass jar of honey, extra virgin olive oil bottle, avocado oil, and sliced apple on warm linen, clean natural light, photorealistic -->
 
 ## 1. 설탕의 대안: 비정제당과 천연 대체당
 빵 반죽에서 설탕은 단맛뿐 아니라 **이스트의 먹이**이자 **보습·갈변(색)** 역할을 합니다.

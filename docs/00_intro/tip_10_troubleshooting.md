@@ -1,6 +1,9 @@
-# [상식] 홈베이킹 실패 원인 진단 & 빠른 대처법
+# 홈베이킹 자주 겪는 실패 원인과 해결법
 
 > 빵이 부풀지 않거나 쿠키가 딱딱해져도, **어느 단계에서 문제가 생겼는지** 알면 다음 번에는 바로잡을 수 있습니다.
+
+![홈베이킹 자주 겪는 실패 원인과 해결법](https://raw.githubusercontent.com/odsgit/healthy-baking-book/main/assets/images/tip_10_troubleshooting.jpg)
+<!-- Image Prompt: Side-by-side editorial baking comparison showing a tall well-risen golden artisan loaf next to a slightly flat underproofed loaf on a rustic wooden board, soft natural light, photorealistic -->
 
 ## 1. 발효빵이 잘 부풀지 않을 때
 * **이스트 상태 확인:** 유통기한이 지났거나 뜨거운 물(45°C 이상)과 만나 사멸했을 가능성이 큽니다.

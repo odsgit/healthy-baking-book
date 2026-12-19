@@ -1,6 +1,9 @@
-# [제빵 상식 1] 장시간 저온 발효가 소화를 돕고 혈당 부담을 낮추는 과학적 원리
+# 장시간 저온 발효의 과학
 
 > 같은 밀가루로 만들어도 '어떻게 발효했는가'에 따라 먹고 난 뒤의 속 편안함이 완전히 달라집니다.
+
+![장시간 저온 발효의 과학](https://raw.githubusercontent.com/odsgit/healthy-baking-book/main/assets/images/tip_01_cold_fermentation.jpg)
+<!-- Image Prompt: Bread dough cold fermenting in a clear glass bowl covered with linen inside a clean minimalist kitchen, natural morning light, photorealistic editorial food photography -->
 
 ## 1. 이스트 양은 줄이고, 시간은 늘리는 이유
 일반적으로 빨리 만드는 빵은 1~2시간 안에 반죽을 부풀리기 위해 이스트를 많이 넣습니다. 반면 **저온 숙성(4°C 냉장고에서 12~24시간)**은 소량의 이스트로 천천히 발효시킵니다. 이 과정에서 효소들이 활발하게 움직여 반죽 속 전분과 단백질을 미리 잘게 분해(사전 소화)합니다.

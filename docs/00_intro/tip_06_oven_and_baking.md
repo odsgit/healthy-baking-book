@@ -1,6 +1,9 @@
-# [상식] 가정용 전기오븐 예열·온도 편차·굽기 실패 방지
+# 가정용 전기오븐 예열·온도 편차·굽기 가이드
 
 > 레시피와 똑같이 구웠는데 윗면만 타거나 속이 설익는다면, 오븐의 **예열과 열선 특성**을 먼저 점검해야 합니다.
+
+![가정용 전기오븐 예열·온도 편차·굽기 가이드](https://raw.githubusercontent.com/odsgit/healthy-baking-book/main/assets/images/tip_06_oven_and_baking.jpg)
+<!-- Image Prompt: Warm golden baked bread loaf resting on a tray inside a modern clean home electric oven, glowing interior light, photorealistic kitchen photography -->
 
 ## 1. 예열은 선택이 아닌 필수
 * 오븐 표시 온도에 도달했더라도 실제 내부 공기와 팬이 데워지려면 **설정 온도보다 10~20°C 높게 10~15분 이상 예열**하는 것이 안전합니다.

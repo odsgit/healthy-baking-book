@@ -1,6 +1,9 @@
-# [제빵 상식 002] 글루텐 형성과 반죽 온도가 빵의 식감을 결정한다
+# 글루텐 형성과 반죽 온도 관리
 
 > 같은 레시피와 같은 계량이라도 어떤 날은 빵이 푹신하고 어떤 날은 떡처럼 뭉치는 가장 큰 이유는 **반죽 온도**와 **글루텐**에 있습니다.
+
+![글루텐 형성과 반죽 온도 관리](https://raw.githubusercontent.com/odsgit/healthy-baking-book/main/assets/images/tip_02_gluten_and_temp.jpg)
+<!-- Image Prompt: Baker's hands gently stretching elastic bread dough for a windowpane test, subtle flour dusting, digital food thermometer on wooden counter nearby, warm daylight, photorealistic -->
 
 ## 1. 글루텐(Gluten)은 빵의 뼈대입니다
 밀가루의 단백질(글리아딘과 글루테닌)이 물과 만나 치대어지면 탄력 있는 그물망인 **글루텐**이 만들어집니다.
