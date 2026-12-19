@@ -2,7 +2,7 @@
 
 - [제0장. 시작하기 전에](docs/00_intro/00_principles.md)
   - [밀가루 단백질 함량 & 도구/계량 가이드](docs/00_intro/01_flour_guide.md)
-- [제1부. 강력분 — 속 편한 발효와 담백한 식사빵](docs/01_strong_flour/01_low_sugar_milk_bread.md)
+- [제1부. 강력분 — 속 편한 발효와 담백한 식사빵](docs/01_strong_flour/README.md)
   - [001. 저당 우유 식빵](docs/01_strong_flour/01_low_sugar_milk_bread.md)
   - [002. 탕종 무설탕 식빵](docs/01_strong_flour/02_tangzhong_sugar_free_bread.md)
   - [003. 통밀 30% 식빵](docs/01_strong_flour/03_whole_wheat_30_bread.md)
