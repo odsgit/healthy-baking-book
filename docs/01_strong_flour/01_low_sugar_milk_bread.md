@@ -2,7 +2,7 @@
 
 > 설탕을 일반 식빵의 절반 수준으로 줄이고, 저온 숙성으로 우유 본연의 고소함과 촉촉한 결을 살린 데일리 식사빵입니다.
 
-![저당 우유 식빵](https://raw.githubusercontent.com/odsgit/healthy-baking-book/main/assets/images/01_low_sugar_milk_bread.webp)
+![저당 우유 식빵](https://raw.githubusercontent.com/odsgit/healthy-baking-book/main/assets/images/01_low_sugar_milk_bread.jpg)
 <!-- Image Prompt: Soft freshly baked low-sugar milk loaf bread sliced open on a wooden board, natural morning light, warm neutral kitchen background, food photography, realistic -->
 
 * **분량:** 옥수수 식빵틀 또는 20×10cm 식빵틀 1개

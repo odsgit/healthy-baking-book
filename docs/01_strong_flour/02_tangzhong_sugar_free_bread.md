@@ -2,7 +2,7 @@
 
 > 밀가루를 미리 익혀 만든 탕종(풀)을 더해, 설탕을 전혀 넣지 않고도 이틀 이상 촉촉하고 쫄깃한 식빵입니다.
 
-![탕종 무설탕 식빵](https://raw.githubusercontent.com/odsgit/healthy-baking-book/main/assets/images/02_tangzhong_sugar_free_bread.webp)
+![탕종 무설탕 식빵](https://raw.githubusercontent.com/odsgit/healthy-baking-book/main/assets/images/02_tangzhong_sugar_free_bread.jpg)
 <!-- Image Prompt: Fluffy sugar-free tangzhong pull-apart loaf bread torn gently by hand showing soft airy crumb, linen cloth, rustic wooden table, soft daylight, photorealistic -->
 
 * **분량:** 식빵틀 1개

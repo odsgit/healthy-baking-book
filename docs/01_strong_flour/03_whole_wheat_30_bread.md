@@ -2,7 +2,7 @@
 
 > 통밀의 구수한 향과 식이섬유를 살리면서도, 거칠지 않고 폭신하게 매일 먹기 좋은 균형 잡힌 식빵입니다.
 
-![통밀 30% 식빵](https://raw.githubusercontent.com/odsgit/healthy-baking-book/main/assets/images/03_whole_wheat_30_bread.webp)
+![통밀 30% 식빵](https://raw.githubusercontent.com/odsgit/healthy-baking-book/main/assets/images/03_whole_wheat_30_bread.jpg)
 <!-- Image Prompt: Rustic 30 percent whole wheat loaf bread with golden crust, whole wheat grains scattered on wooden cutting board, warm natural lighting, clean minimal background -->
 
 * **분량:** 식빵틀 1개
