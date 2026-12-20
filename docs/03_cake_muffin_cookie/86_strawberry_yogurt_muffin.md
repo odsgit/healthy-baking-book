@@ -1,36 +1,35 @@
-# 딸기·요거트 산뜻 저당 머핀
+# 딸기·요거트 촉촉 머핀
 
-> 인공 딸기 향료와 색소 없이 상큼한 생딸기와 플레인 요거트만으로 자연스러운 과즙과 폭신한 식감을 살린 건강 과일 머핀입니다.
+> 상큼한 생딸기와 플레인 무가당 요거트를 넣어, 무거운 크림 없이 산뜻하게 구워내는 계절 과일 머핀입니다.
 
-![딸기·요거트 산뜻 저당 머핀](https://raw.githubusercontent.com/odsgit/healthy-baking-book/main/assets/images/86_strawberry_yogurt_muffin.jpg)
-<!-- Image Prompt: Six fluffy golden yogurt muffins topped and studded with baked ruby red fresh strawberries in unbleached parchment liners on a wooden cooling rack, fresh strawberries nearby, bright spring morning light, photorealistic food photography -->
+![딸기·요거트 촉촉 머핀](https://raw.githubusercontent.com/odsgit/healthy-baking-book/main/assets/images/86_strawberry_yogurt_muffin.jpg)
+<!-- Image Prompt: Soft golden strawberry yogurt muffins in white paper liners with red diced strawberries on top, fresh strawberries nearby, bright natural light, photorealistic -->
 
 * **분량:** 머핀 6개분
-* **오븐:** 180°C / **20~22분**
+* **오븐:** 180°C / **19~21분**
 * **난이도:** 입문
 
 ## 재료
 
 | 구분 | 재료 | 수량 | 비고/건강 대체재 |
 | :--- | :--- | :--- | :--- |
-| 습식 | 달걀 | 1개 | 실온 |
-| 습식 | 비정제 사탕수수당 | 30g | 알룰로스 15g 혼합 가능 |
-| 습식 | 플레인 무가당 요거트 | 85g | |
-| 습식 | 포도씨유 (또는 현미유) | 30g | |
 | 가루류 | 박력분 | 130g | |
-| 가루류 | 알루미늄 프리 베이킹파우더 | 5g | |
+| 가루류 | 알루미늄 프리 베이킹파우더 | 4.5g | |
 | 가루류 | 소금 | 1g | |
-| 과일 | 생딸기 (작게 깍둑썰기) | 90g | 키친타월로 겉 물기 제거 (냉동 딸기 가능) |
+| 습식 | 플레인 무가당 요거트 | 80g | |
+| 습식 | 달걀 | 1개 | 실온 |
+| 습식 | 비정제 사탕수수당 | 25g | |
+| 습식 | 포도씨유 | 30g | |
+| 과일 | 생딸기 (잘게 깍둑썬 것) | 70g | 키친타월로 물기 살짝 제거 |
 
 ## 만드는 법
 
-1. **습식 섞기:** 볼에 달걀, 설탕, 소금을 넣고 거품기로 충분히 풀어준 뒤 요거트와 오일을 넣고 매끈하게 섞습니다.
-2. **가루 합치기:** 박력분과 베이킹파우더를 체 쳐 넣고 날가루가 살짝 남을 때까지 주걱으로 자르듯이 섞습니다.
-3. **딸기 버무리기:** 작게 썬 딸기 2/3 분량을 넣어 과육이 으깨지지 않게 가볍게 합칩니다.
-4. **팬닝 & 굽기:** 머핀 유산지를 깐 틀에 80%씩 채우고 남은 딸기 조각을 윗면에 올려 **180°C** 예열 오븐에서 **20~22분** 노릇하게 굽습니다.
+1. **습식 섞기:** 볼에 요거트, 달걀, 설탕, 포도씨유, 소금을 넣고 매끄럽게 섞습니다.
+2. **가루 & 딸기:** 가루류를 체 쳐 넣고 가볍게 섞은 뒤, 다진 딸기 50g을 넣어 조심스럽게 섞습니다.
+3. **팬닝 & 굽기:** 머핀틀에 80% 채우고 남은 딸기 20g을 윗면에 올린 뒤, **180°C** 예열 오븐에서 **19~21분** 굽습니다.
 
 ## 세대별·건강 맞춤 팁
 
-* **아이용:** 무카페인이며 생딸기가 오븐에서 잼처럼 달콤하게 익어 아이들이 가장 좋아하는 과일 머핀입니다.
-* **어르신용:** 비타민 C가 풍부한 딸기와 부드러운 요거트 반죽의 조화로 입맛을 산뜻하게 돋워줍니다.
-* **알레르기 대체:** 두유 요거트를 사용하면 유제품·견과류 프리로 완성됩니다.
+* **아이용:** 구운 딸기의 향이 은은하게 퍼져 우유와 찰떡궁합인 간식입니다.
+* **어르신용:** 제철 과일의 수분 덕분에 목이 덜 메이는 촉촉한 머핀입니다.
+* **알레르기 대체:** 두유 요거트를 사용하면 유제품 프리로 만들 수 있습니다.
