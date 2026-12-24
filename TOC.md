@@ -112,6 +112,7 @@
   - [저당 진저브레드맨 쿠키](docs/03_cake_muffin_cookie/94_low_sugar_gingerbread_man_cookie.md)
   - [저당 박력분 초코칩 쿠키](docs/03_cake_muffin_cookie/95_low_sugar_cake_flour_choco_chip_cookie.md)
   - [저당 강력분 초코칩 쿠키](docs/03_cake_muffin_cookie/96_low_sugar_bread_flour_choco_chip_cookie.md)
+  - [저당 기본 제누아즈](docs/03_cake_muffin_cookie/97_low_sugar_genoise_sponge.md)
 - [제4부. 르방(천연발효종) — 깊은 풍미의 사워도우 & 식사빵](docs/04_levain_sourdough/README.md)
   - [르방(발효종) 만들기와 피딩·관리 루틴](docs/04_levain_sourdough/levain_01_starter_and_feeding.md)
   - [르방 컨트리 사워도우 깜빠뉴](docs/04_levain_sourdough/levain_02_country_sourdough_campagne.md)
