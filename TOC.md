@@ -12,6 +12,7 @@
   - [무첨가 빵의 노화를 막는 보관·냉동·데우기](docs/00_intro/tip_08_storage_and_reheating.md)
   - [실패를 줄이는 정밀 계량과 필수 홈베이킹 도구](docs/00_intro/tip_09_scaling_and_tools.md)
   - [홈베이킹 자주 겪는 실패 원인과 해결법](docs/00_intro/tip_10_troubleshooting.md)
+  - [밀가루·당류·유지류 건강 대체 비율표](docs/00_intro/tip_11_substitution_ratio_table.md)
 - [제1부. 강력분 — 속 편한 발효와 담백한 식사빵](docs/01_strong_flour/README.md)
   - [저당 우유 식빵](docs/01_strong_flour/01_low_sugar_milk_bread.md)
   - [탕종 무설탕 식빵](docs/01_strong_flour/02_tangzhong_sugar_free_bread.md)
